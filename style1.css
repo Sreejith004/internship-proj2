@@ -1,0 +1,39 @@
+body{
+    background-image: url(loginbgimage.jpg);
+}
+h1{
+    color: darkgoldenrod;
+    font-size: 100px;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+input{
+    width: 250px;
+    height: 20px;
+    padding: 10px;
+    right: 30px;
+    text-align: center;
+}
+.b1{
+    color: aqua;
+    background-color: blueviolet;
+    font-size: 18px;
+    border-radius: 3px;
+    margin-right: 40px;
+    border-radius: 20px;
+    font-weight:bolder;
+}
+.b2{
+    font-size: 18px;
+    border-radius: 3px;
+    color:blue;
+    background-color: darkorange;
+    font-weight:bolder;
+}
+.login{
+    color: red;
+    font-weight: bolder;
+    font-size: 20px;
+    font-family:sans-serif;
+}
+

@@ -1,0 +1,44 @@
+img{
+    width:370px;
+    color:greenyellow;
+    border-radius: 15px;
+    border:solid;
+    border-width: 10px;
+}
+hr{
+    background-color: darkgoldenrod;
+    height: 15px;
+}
+.tob1{
+    background-color: darkgoldenrod;
+    display: inline-block;
+    padding-right: 100px;
+    padding-left: 100px;
+}
+.fa-square-instagram{
+    margin-right: 130px;
+    padding-top: 20px;
+    padding-right: 400px;
+    color:blueviolet;
+    font-size: 50px;
+    margin-right: 240px;
+}
+.fa-facebook{
+    color:darkblue;
+    padding-right: 70px;
+    font-size: 50px;
+}
+.tob{
+    padding-left: 40px;
+}
+.head{
+    background-color: darkgoldenrod;
+    display: inline-block;
+}
+p{
+    font-size: 30px;
+    text-align: center;
+}
+
+
+
